@@ -85,7 +85,7 @@ LEFT JOIN company_dim ON topPayingDataAnalystJobs.companyId = company_dim.compan
 - Remote and hybrid positions appear among the top-paying jobs.
 - The highest salary (650,000) is significantly above the others.
 
-![TopPayingJobs](Assets\top_paying_data_jobs_2023_bar_chart.png)
+![TopPayingJobs](Assets\top.png)
 ***The Bar chart shows *top ten highest* paying data analyst roles for year 2023.***
 ### 2. Top Paying Data Analyst Skills
 ```SQL
